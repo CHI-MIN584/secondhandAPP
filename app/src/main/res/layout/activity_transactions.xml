@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="#F5F7F5">
+    <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/back" style="@style/SecondaryButton" android:text="‹ 返回"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:text="交易紀錄"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Body" android:text="本頁所有付款、退款與撥款均為模擬。"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/buying" style="@style/PrimaryButton" android:text="我買的" android:layout_weight="1"/>
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/selling" style="@style/SecondaryButton" android:text="我賣的" android:layout_weight="1"/>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/empty" style="@style/Body" android:text="目前沒有商品" android:gravity="center" android:padding="12dp" android:visibility="gone"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/orders" android:orientation="vertical">
+
+</LinearLayout>
+    </ScrollView>
+</LinearLayout>

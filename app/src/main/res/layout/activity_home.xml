@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="#F5F7F5">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:text="校園二手交易"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <EditText android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/keyword" style="@style/Field" android:hint="搜尋商品名稱" android:inputType="text" android:layout_weight="1"/>
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/search" style="@style/PrimaryButton" android:text="搜尋" android:layout_weight="1"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/category" style="@style/SecondaryButton" android:text="分類" android:layout_weight="1"/>
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/publish" style="@style/PrimaryButton" android:text="＋ 刊登" android:layout_weight="1"/>
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/favorites" style="@style/SecondaryButton" android:text="收藏" android:layout_weight="1"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/orders" style="@style/SecondaryButton" android:text="交易紀錄" android:layout_weight="1"/>
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/profile" style="@style/SecondaryButton" android:text="個人中心" android:layout_weight="1"/>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:text="最新上架"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/empty" style="@style/Body" android:text="目前沒有商品" android:gravity="center" android:padding="12dp" android:visibility="gone"/>
+    <androidx.recyclerview.widget.RecyclerView android:layout_width="match_parent" android:layout_height="0dp" android:id="@+id/list" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="8dp"/>
+</LinearLayout>

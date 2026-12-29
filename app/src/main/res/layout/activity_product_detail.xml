@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:background="#F5F7F5">
+        <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/back" style="@style/SecondaryButton" android:text="‹ 返回"/>
+        <ImageView android:layout_width="match_parent" android:layout_height="230dp" android:id="@+id/photo" android:src="@drawable/placeholder" android:scaleType="centerCrop" android:contentDescription="商品圖片" android:layout_marginBottom="12dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/title" style="@style/Title" android:text=""/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/price" style="@style/Body" android:text="" android:textColor="#B33C37" android:textSize="22sp" android:textStyle="bold"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/meta" style="@style/Body" android:text=""/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/description" style="@style/Body" android:text=""/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/seller" style="@style/Body" android:text=""/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/status" style="@style/Body" android:text=""/>
+        <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/favorite" style="@style/SecondaryButton" android:text="加入收藏"/>
+        <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/buy" style="@style/PrimaryButton" android:text="立即購買"/>
+    </LinearLayout>
+</ScrollView>

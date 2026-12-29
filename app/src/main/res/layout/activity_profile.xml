@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="#F5F7F5">
+    <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/back" style="@style/SecondaryButton" android:text="‹ 返回"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:text="個人中心"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/email" style="@style/Body" android:text=""/>
+    <EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/name" style="@style/Field" android:hint="暱稱" android:inputType="text"/>
+    <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/rename" style="@style/PrimaryButton" android:text="儲存暱稱"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/orders" style="@style/SecondaryButton" android:text="交易紀錄" android:layout_weight="1"/>
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/favorites" style="@style/SecondaryButton" android:text="我的收藏" android:layout_weight="1"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/publish" style="@style/PrimaryButton" android:text="新增刊登" android:layout_weight="1"/>
+        <Button android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/logout" style="@style/SecondaryButton" android:text="登出" android:layout_weight="1"/>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:text="我的商品"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/empty" style="@style/Body" android:text="目前沒有商品" android:gravity="center" android:padding="12dp" android:visibility="gone"/>
+    <androidx.recyclerview.widget.RecyclerView android:layout_width="match_parent" android:layout_height="0dp" android:id="@+id/list" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="8dp"/>
+</LinearLayout>
